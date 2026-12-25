@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dagmawit Mekuria | Portfolio</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#home">DM<span>.</span></a>
+  <nav>
+    <a href="#about">About Me</a><a href="#skills">Skills</a><a href="#education">Education</a>
+    <a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="glow"></div>
+  <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+  <h1>I am <span>Dagmawit Mekuria</span></h1>
+  <h2>Web Developer <i>&amp;</i> Data Analyst</h2>
+  <p class="intro">I enjoy building useful digital experiences and turning data into clear insights.</p>
+  <div class="actions"><a class="btn primary" href="#about">View My Profile</a><a class="btn" href="/cv">Download CV</a></div>
+</section>
+<section id="about" class="section"><p class="eyebrow">01 / ABOUT</p><h2>About Me</h2><p>Welcome! I am Dagmawit Mekuria. I am interested in web development and data analysis, and I am building my skills through learning and practical projects.</p></section>
+<section id="skills" class="section"><p class="eyebrow">02 / EXPERTISE</p><h2>Skills</h2><div class="chips"><span>Web Development</span><span>Data Analysis</span><span>Problem Solving</span><span>Communication</span></div></section>
+<section id="education" class="section"><p class="eyebrow">03 / LEARNING</p><h2>Education</h2><p>Add your school, qualification, and study dates here.</p></section>
+<section id="experience" class="section"><p class="eyebrow">04 / JOURNEY</p><h2>Experience</h2><p>Add your work experience, volunteering, or practical learning projects here.</p></section>
+<section id="projects" class="section"><p class="eyebrow">05 / WORK</p><h2>Projects</h2><div class="project"><h3>Portfolio Website</h3><p>A personal website to introduce my skills, learning journey, and projects.</p></div></section>
+<section id="contact" class="section"><p class="eyebrow">06 / SAY HELLO</p><h2>Contact</h2>
+{% with messages = get_flashed_messages() %}{% if messages %}<p class="notice">{{ messages[0] }}</p>{% endif %}{% endwith %}
+<form action="/contact" method="post"><input name="name" placeholder="Your name" required><input name="email" type="email" placeholder="Your email" required><textarea name="message" placeholder="Your message" rows="5" required></textarea><button class="btn primary" type="submit">Send Message</button></form>
+</section>
+</main><footer>© 2026 Dagmawit Mekuria · Personal Portfolio</footer>
+</body></html>
